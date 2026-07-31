@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0c0a09" />
+    <!--
+      Content-Security-Policy — trust surface, minimised.
+      script-src MUST include the Cloudflare beacon + feedback origins.
+      connect-src MUST include wss:/ws: (nostr relays for signalling), the beacon + feedback origins.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://feedback.benrichardson.dev; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' wss: ws: https://cloudflareinsights.com https://feedback.benrichardson.dev; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'"
+    />
+    <meta name="description" content="Send a password, API key or recovery phrase device-to-device over a one-time encrypted channel — read once, then burned, with nothing stored on any server." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:title" content="Burnwell" />
+    <meta property="og:description" content="Send a password, API key or recovery phrase device-to-device over a one-time encrypted channel — read once, then burned, with nothing stored on any server." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://burnwell.benrichardson.dev/" />
+    <meta property="og:image" content="https://burnwell.benrichardson.dev/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Burnwell" />
+    <meta name="twitter:description" content="Send a password, API key or recovery phrase device-to-device over a one-time encrypted channel — read once, then burned, with nothing stored on any server." />
+    <meta name="twitter:image" content="https://burnwell.benrichardson.dev/og.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Burnwell" />
+    <title>Burnwell — one-time encrypted secret hand-off</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Burnwell",
+        "description": "Send a password, API key or recovery phrase device-to-device over a one-time encrypted channel — read once, then burned, with nothing stored on any server.",
+        "url": "https://burnwell.benrichardson.dev/",
+        "image": "https://burnwell.benrichardson.dev/og.png",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web browser",
+        "browserRequirements": "Requires JavaScript",
+        "author": { "@type": "Person", "name": "Ben Richardson", "url": "https://benrichardson.dev" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba2bab2193ba42c1bea3d6714fcd0e28"}'></script>
+    <script defer src="https://feedback.benrichardson.dev/w.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

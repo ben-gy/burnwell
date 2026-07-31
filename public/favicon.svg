@@ -1,0 +1,16 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burnwell">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c1206"/>
+      <stop offset="1" stop-color="#0c0a09"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="256" y1="96" x2="256" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="0.5" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#tile)"/>
+  <path d="M256 100c14 46-6 76-38 104-40 35-70 74-70 128 0 62 50 108 108 108s108-46 108-112c0-34-14-60-30-82-8 22-24 34-42 36 22-44 8-96-44-146 4 40-16 60-42 82-30 26-46 52-46 84 0-56 46-82 74-118 26-32 40-64 34-84z" fill="url(#flame)"/>
+  <path d="M256 300c18 8 30 26 30 48 0 26-20 46-46 46-22 0-40-16-44-38 22 6 42-2 52-22 6-12 8-24 8-34z" fill="#fff7ed" fill-opacity="0.9"/>
+</svg>
